@@ -14,4 +14,8 @@
         - 서버는 클라이언트 요청이 오면 해당 포트로 연결한다 : (Socket) (instance of ServerSocket).accept();
         - 참초: [java ServerSocket](http://download.java.net/jdk7/archive/b123/docs/api/java/net/ServerSocket.html)
 
-* in/out작업
+* 작업 후 소켓 닫기
+    - 클라이언트 
+        - (instance of socket).close();
+    - 서버
+        - (instance of socket).close();
